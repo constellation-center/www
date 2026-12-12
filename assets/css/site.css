@@ -95,7 +95,7 @@ main:focus { outline: none; }
 .photo--initials { font-family: var(--serif); font-size: 1.8rem; color: var(--iron); }
 .person .name { font-weight: 700; font-size: .92rem; color: var(--ink); text-decoration: none; }
 .person .name:hover { color: var(--red); text-decoration: underline; }
-.role-tag { display: inline-block; margin: .3rem 0 .15rem; padding: .1rem .5rem; font-size: .65rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--red); border-radius: 2px; }
+.role-tag { display: block; margin: .2rem 0 0; font-size: .78rem; font-style: italic; color: var(--iron); }
 .person .title { color: var(--muted); margin-top: .2rem; }
 .person .institution { color: var(--iron); margin-top: .15rem; }
 
