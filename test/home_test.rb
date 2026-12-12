@@ -20,7 +20,7 @@ class HomeTest < Minitest::Test
     m = page("index.html").css(".home-body section").first.text.gsub(/\s+/, " ")
     assert_includes m, "Today’s AI runs like the mainframes of the 1960s."
     assert_includes m, "hospitals, schools, businesses, and governments"
-    assert_includes m, "develop the fundamentals needed for a locally-owned AI future."
+    assert_includes m, "develop the fundamentals for a locally-owned AI future."
     refute_includes m, "Constellation Kit"
   end
 
