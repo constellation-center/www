@@ -8,7 +8,7 @@ class PapersTest < Minitest::Test
 
   def test_intro_and_count
     assert_includes doc.at_css("main").text, "Selected prior work by Center investigators."
-    assert_equal 27, entries.size
+    assert_equal 28, entries.size
   end
 
   def test_papers_nav_is_active
