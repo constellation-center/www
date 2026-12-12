@@ -1,0 +1,39 @@
+# Constellation Center website. Restart `jekyll serve` after editing this file.
+title: Constellation Center
+description: >-
+  A personal computing revolution for AI. The Constellation Center is a research
+  center based at Carnegie Mellon University building locally-owned AI.
+url: ""      # set when the custom domain is configured
+baseurl: ""
+
+scholar:
+  style: apa
+  locale: en
+  sort_by: year
+  order: descending
+  source: ./_bibliography
+  bibliography: papers
+  bibliography_template: bibtemplate
+  bibliography_list_tag: ul
+  repository: papers
+  group_by: none   # papers.html groups by research area (the `area` field)
+
+markdown: kramdown
+plugins:
+  - jekyll-scholar
+
+# Setting `exclude` REPLACES Jekyll's defaults, so they are repeated here.
+# Root-level PDFs are excluded by _plugins/exclude_root_pdfs.rb. Don't add "*.pdf" here: it would drop papers/.
+exclude:
+  - docs/
+  - test/
+  - Rakefile
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .sass-cache/
+  - .jekyll-cache/
+  - .superpowers/
+  - gemfiles/
+  - node_modules/
+  - vendor/

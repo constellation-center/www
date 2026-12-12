@@ -1,0 +1,17 @@
+{{ reference }}
+
+<div class="bib-actions">
+  {% if entry.award %}<span class="bib-award">Awarded {{ entry.award }}</span>{% endif %}
+  {% if link %}<a href="{{ link }}">pdf</a>{% endif %}
+  {% if entry.code %}<a href="{{ entry.code }}">code</a>{% endif %}
+  {% if entry.abstract %}
+  <details><summary>abstract</summary>
+    <div class="bib-detail"><b>Abstract:</b> {{ entry.abstract }}</div>
+  </details>
+  {% endif %}
+  <details><summary>bibtex</summary>
+    <div class="bib-detail"><b>BibTeX:</b><pre>{{ entry.bibtex }}</pre></div>
+  </details>
+</div>
+
+{% if entry.press %}<p class="bib-press">Press Coverage: {{ entry.press }}</p>{% endif %}

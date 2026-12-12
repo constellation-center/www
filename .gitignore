@@ -1,0 +1,15 @@
+# No PDFs at the repo root. Paper PDFs live in papers/.
+/*.pdf
+
+# Brainstorm mockups
+.superpowers/
+
+# Jekyll
+_site/
+.jekyll-cache/
+.sass-cache/
+vendor/
+.bundle/
+
+# Local planning docs
+docs/

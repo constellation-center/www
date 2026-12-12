@@ -1,0 +1,290 @@
+% Selected prior work by Constellation Center investigators.
+% Every entry needs area = {software|models|hardware|energy}. A PDF at papers/<key>.pdf gets a "pdf" link automatically. Optional fields: code, award, press, abstract.
+% Use Unicode for accented names (e.g. Kjølstad), not LaTeX accent macros.
+
+%%% Olivia Hsu
+@inproceedings{hsu-cgo25,
+  area = {hardware},
+  author = {Olivia Hsu and A. Rucker and T. Zhao and V. Desai and Kunle Olukotun and Fredrik Kjolstad},
+  title = {{Stardust: Compiling Sparse Tensor Algebra to a Reconfigurable Dataflow Architecture}},
+  booktitle = {Proceedings of the 23rd ACM/IEEE International Symposium on Code Generation and Optimization (CGO)},
+  series = {CGO '25},
+  pages = {628--643},
+  publisher = {Association for Computing Machinery},
+  year = {2025}
+}
+
+@inproceedings{hsu-asplos23,
+  area = {hardware},
+  author = {Olivia Hsu and Maxwell Strange and Ritvik Sharma and Jaeyeon Won and Kunle Olukotun and Joel S. Emer and Mark A. Horowitz and Fredrik Kjølstad},
+  title = {{The Sparse Abstract Machine}},
+  booktitle = {Proceedings of the 28th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)},
+  series = {ASPLOS '23},
+  publisher = {Association for Computing Machinery},
+  year = {2023}
+}
+
+@inproceedings{koul-vlsi24,
+  area = {hardware},
+  author = {K. Koul and M. Strange and J. Melchert and A. Carsello and Y. Mei and Olivia Hsu and T. Kong and P.-H. Chen and H. Ke and K. Zhang and Q. Liu and G. Nyengele and A. Balasingam and J. Adivarahan and R. Sharma and Z. Xie and C. Torng and J. Emer and F. Kjolstad and M. Horowitz and P. Raina},
+  title = {{Onyx: A 12nm 756 GOPS/W Coarse-Grained Reconfigurable Array for Accelerating Dense and Sparse Applications}},
+  booktitle = {IEEE Symposium on VLSI Technology and Circuits},
+  publisher = {IEEE},
+  year = {2024}
+}
+
+@inproceedings{lacouture-asplos26,
+  area = {hardware},
+  author = {Rubens Lacouture and Nathan Zhang and Ritvik Sharma and Marco Siracusa and Fredrik Kjolstad and Kunle Olukotun and Olivia Hsu},
+  title = {{FuseFlow: A Fusion-Centric Compilation Framework for Sparse Deep Learning on Streaming Dataflow}},
+  booktitle = {Proceedings of the 31st ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)},
+  series = {ASPLOS '26},
+  pages = {798--820},
+  publisher = {Association for Computing Machinery},
+  year = {2026}
+}
+
+@misc{williams-arxiv26,
+  area = {hardware},
+  author = {E. Williams and J. Lubin and Rubens Lacouture and Sarah E. Chasins and Olivia Hsu},
+  title = {{Interactive Compiler Scheduling by Navigation}},
+  year = {2026},
+  howpublished = {arXiv:2611.35064}
+}
+
+@inproceedings{zhang-icml25,
+  area = {hardware},
+  author = {Genghan Zhang and Weixin Liang and Olivia Hsu and Kunle Olukotun},
+  title = {{Adaptive Self-Improvement LLM Agentic System for ML Library Development}},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning (ICML)},
+  series = {ICML '25},
+  year = {2025}
+}
+
+%%% {Le Goues}, Claire
+@article{legoues-tse12,
+  area = {software},
+  author = {{Le Goues}, Claire and ThanhVu Nguyen and Stephanie Forrest and Westley Weimer},
+  title = {{GenProg: A Generic Method for Automatic Software Repair}},
+  journal = {IEEE Transactions on Software Engineering},
+  volume = {38},
+  number = {1},
+  pages = {54--72},
+  year = {2012},
+  doi = {10.1109/TSE.2011.104}
+}
+
+@inproceedings{ni-icse21,
+  area = {software},
+  author = {Ansong Ni and Daniel Ramos and Aidan Z. H. Yang and Inês Lynce and Vasco M. Manquinho and Ruben Martins and {Le Goues}, Claire},
+  title = {{SOAR: A Synthesis Approach for Data Science API Refactoring}},
+  booktitle = {Proceedings of the 43rd IEEE/ACM International Conference on Software Engineering (ICSE)},
+  series = {ICSE '21},
+  pages = {112--124},
+  publisher = {IEEE},
+  year = {2021},
+  doi = {10.1109/ICSE43902.2021.00023}
+}
+
+@inproceedings{ramos-ase23,
+  area = {software},
+  author = {Daniel Ramos and Hailie Mitchell and Inês Lynce and Vasco M. Manquinho and Ruben Martins and {Le Goues}, Claire},
+  title = {{MELT: Mining Effective Lightweight Transformations from Pull Requests}},
+  booktitle = {Proceedings of the 38th IEEE/ACM International Conference on Automated Software Engineering (ASE)},
+  series = {ASE '23},
+  pages = {1516--1528},
+  publisher = {IEEE},
+  year = {2023},
+  doi = {10.1109/ASE56229.2023.00117},
+  code = {https://github.com/squaresLab/MELT/}
+}
+
+@inproceedings{durschmid-icse24,
+  area = {software},
+  author = {Tobias Dürschmid and Christopher S. Timperley and David Garlan and {Le Goues}, Claire},
+  title = {{ROSInfer: Statically Inferring Behavioral Component Models for ROS-based Robotics Systems}},
+  booktitle = {Proceedings of the IEEE/ACM 46th International Conference on Software Engineering (ICSE)},
+  series = {ICSE '24},
+  year = {2024},
+  doi = {10.1145/3597503.3639206},
+  code = {https://github.com/cmu-rss-lab/rosdiscover}
+}
+
+@inproceedings{timperley-icsa22,
+  area = {software},
+  author = {Christopher S. Timperley and Tobias Dürschmid and Bradley Schmerl and David Garlan and {Le Goues}, Claire},
+  title = {{ROSDiscover: Statically Detecting Run-Time Architecture Misconfigurations in Robotics Systems}},
+  booktitle = {Proceedings of the 19th IEEE International Conference on Software Architecture (ICSA)},
+  series = {ICSA '22},
+  pages = {112--123},
+  publisher = {IEEE},
+  year = {2022},
+  doi = {10.1109/ICSA53651.2022.00019},
+  code = {https://github.com/cmu-rss-lab/rosdiscover}
+}
+
+@inproceedings{eladawy-icse24,
+  area = {software},
+  author = {Hadeel Eladawy and {Le Goues}, Claire and Yuriy Brun},
+  title = {{Automated Program Repair, What Is It Good For? Not Absolutely Nothing!}},
+  booktitle = {Proceedings of the 46th International Conference on Software Engineering (ICSE)},
+  series = {ICSE '24},
+  pages = {1017--1029},
+  address = {Lisbon, Portugal},
+  year = {2024},
+  doi = {10.1145/3597503.3639095}
+}
+
+@inproceedings{yang-icse24,
+  area = {software},
+  author = {Aidan Z. H. Yang and {Le Goues}, Claire and Ruben Martins and Vincent J. Hellendoorn},
+  title = {{Large Language Models for Test-Free Fault Localization}},
+  booktitle = {Proceedings of the 46th IEEE/ACM International Conference on Software Engineering (ICSE)},
+  series = {ICSE '24},
+  year = {2024},
+  doi = {10.1145/3597503.3623342},
+  code = {https://github.com/squaresLab/LLMAO}
+}
+
+%%% Lalitha Sankar
+@inproceedings{gilani-neurips25,
+  area = {models},
+  author = {Atefeh Gilani and Naima Tasnim and Lalitha Sankar and Oliver Kosut},
+  title = {{GeoClip: Geometry-Aware Clipping for Differentially Private SGD}},
+  booktitle = {Conference on Neural Information Processing Systems (NeurIPS)},
+  year = {2025}
+}
+
+@inproceedings{gilani-neurips26,
+  area = {models},
+  author = {Atefeh Gilani and Sajani Vithana and Carol Xuan Long and Oliver Kosut and Lalitha Sankar and Flavio P. Calmon},
+  title = {{ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport}},
+  booktitle = {Conference on Neural Information Processing Systems (NeurIPS)},
+  year = {2026}
+}
+
+@inproceedings{stromberg-neurips25,
+  area = {models},
+  author = {Nathan Stromberg and Christos Thrampoulidis and Lalitha Sankar},
+  title = {{Thumb on the Scale: Optimal Loss Weighting in Last Layer Retraining}},
+  booktitle = {Conference on Neural Information Processing Systems (NeurIPS)},
+  year = {2025}
+}
+
+@misc{tasnim-arxiv26,
+  area = {models},
+  author = {Naima Tasnim and Lalitha Sankar and Oliver Kosut},
+  title = {{DP-MacAdam: Differentially Private Mechanism with Adaptive Clipping and Adaptive Momentum}},
+  howpublished = {arXiv:2606.05435},
+  year = {2026}
+}
+
+%%% Aditi Raghunathan
+@inproceedings{raghunathan-iclr18,
+  area = {models},
+  author = {Aditi Raghunathan and Jacob Steinhardt and Percy Liang},
+  title = {{Certified Defenses against Adversarial Examples}},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2018}
+}
+
+@inproceedings{zhong-iclr26,
+  area = {models},
+  author = {Ziqian Zhong and Aditi Raghunathan and Nicholas Carlini},
+  title = {{ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases}},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2026},
+  code = {https://github.com/safety-research/impossiblebench}
+}
+
+%%% Virginia Smith
+@inproceedings{smith-neurips17,
+  area = {models},
+  author = {Virginia Smith and Chao-Kai Chiang and Maziar Sanjabi and Ameet S. Talwalkar},
+  title = {{Federated Multi-Task Learning}},
+  booktitle = {Conference on Neural Information Processing Systems (NeurIPS)},
+  year = {2017},
+  code = {https://github.com/gingsmith/fmtl}
+}
+
+@article{kolawole-tmlr25,
+  area = {models},
+  author = {Steven Kolawole and Don Dennis and Ameet Talwalkar and Virginia Smith},
+  title = {{Agreement-Based Cascading for Efficient Inference}},
+  journal = {Transactions on Machine Learning Research},
+  year = {2025}
+}
+
+%%% Akshitha Sriraman
+@inproceedings{sriraman-asplos20,
+  area = {hardware},
+  author = {Akshitha Sriraman and Abhishek Dhanotia},
+  title = {{Accelerometer: Understanding Acceleration Opportunities for Data Center Overheads at Hyperscale}},
+  booktitle = {Proceedings of the 25th International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)},
+  series = {ASPLOS '20},
+  year = {2020},
+  doi = {10.1145/3373376.3378450},
+  code = {https://github.com/akshithasriraman/Accelerometer}
+}
+
+@inproceedings{wang-isca24,
+  area = {hardware},
+  author = {Jaylen Wang and Daniel S. Berger and Fiodar Kazhamiaka and Celine Irvene and Chaojie Zhang and Esha Choukse and Kali Frost and Rodrigo Fonseca and Brijesh Warrier and Chetan Bansal and Jonathan Stern and Ricardo Bianchini and Akshitha Sriraman},
+  title = {{Designing Cloud Servers for Lower Carbon}},
+  booktitle = {Proceedings of the 51st International Symposium on Computer Architecture (ISCA)},
+  series = {ISCA '24},
+  year = {2024},
+  code = {https://github.com/Azure/AzurePublicDataset/blob/master/AzureGreenSKUFramework2023.md}
+}
+
+%%% Heather Miller
+@inproceedings{khattab-iclr24,
+  area = {software},
+  author = {Omar Khattab and Arnav Singhvi and Paridhi Maheshwari and Zhiyuan Zhang and Keshav Santhanam and Sri Vardhamanan A and Saiful Haq and Ashutosh Sharma and Thomas T. Joshi and Hanna Moazam and Heather Miller and Matei Zaharia and Christopher Potts},
+  title = {{DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines}},
+  booktitle = {The Twelfth International Conference on Learning Representations (ICLR)},
+  year = {2024}
+}
+
+%%% Amritanshu Pandey
+@article{pandey-tpwrs19,
+  area = {energy},
+  author = {Amritanshu Pandey and Marko Jereminov and Martin R. Wagner and David M. Bromberg and Gabriela Hug and Larry Pileggi},
+  title = {{Robust Power Flow and Three-Phase Power Flow Analyses}},
+  journal = {IEEE Transactions on Power Systems},
+  volume = {34},
+  number = {1},
+  pages = {616--626},
+  year = {2019}
+}
+
+%%% Justine Sherry (copied from the homepage bib.bib)
+@inproceedings {lei-nsdi2026,
+  area = {hardware},
+  title = {{FAST: An Efficient Scheduler for All-to-All GPU Communication}},
+  author = {Yiran Lei and Dongjoo Lee and Liangyu Zhao and Daniar Kurniawan and Chanmyeong Kim and Heetaek Jeong and Changsu Kim and Hyeonseong Choi and Liangcheng Yu and Arvind Krishnamurthy and Justine Sherry and Eriko Nurvitadhi},
+   booktitle = {23rd {USENIX} Symposium on Networked Systems Design and Implementation (NSDI)},
+    year = {2026},
+    isbn = {},
+    address = {Renton, WA},
+    pages = {},
+    publisher = {{USENIX} Association},
+    month = may,
+    series = {{NSDI}~'26},
+  abstract = {{All-to-All(v) communication is a critical primitive in modern machine learning workloads, particularly mixture-of-experts (MoE) models. Unfortunately, efficient scheduling is challenging due to workload skew, heterogeneous two-tier fabrics, and incast congestion, compounded by the dynamic nature of MoE workloads, where traffic shifts every few hundred milliseconds. Existing schedulers are hardly scalable, incurring seconds to hours of synthesis time, making them impractical.
+We present FAST, an efficient All-to-All(v) scheduler. FAST addresses skew through intra-server rebalancing and enforces balanced, one-to-one scale-out transfers that avoid incast. Evaluated extensively on both NVIDIA H200 and AMD MI300X clusters, FAST consistently outperforms state-of-the-art solutions on skewed workloads while reducing synthesis time by orders of magnitude.}}
+}
+
+@inproceedings {zhao-osdi20,
+  area = {hardware},
+  author = {Zhipeng Zhao and Hugo Sadok and Nirav Atre and James Hoe and Vyas Sekar and Justine Sherry},
+  title = {Achieving 100Gbps Intrusion Prevention on a Single Server},
+  booktitle = {Proceedings of the 14th {USENIX} Symposium on Operating Systems Design and Implementation ({OSDI})},
+  series = {OSDI '20},
+  year = {2020},
+  publisher = {USENIX Association},
+  address = {Berkeley, CA, USA},
+  code = {https://github.com/cmu-snap/pigasus},
+  press = {<a href="https://blog.acolyer.org/2020/11/16/pigasus/">The Morning Paper</a>, <a href="https://www.darkreading.com/attacks-breaches/researchers-say-theyve-developed-fastest-open-source-ids-ips/d/d-id/1339472">Dark Reading</a>},
+  abstract = {Intrusion Detection and Prevention Systems (IDS/IPS) are among the most demanding stateful network  functions. Today's network operators are faced with securing 100Gbps networks with 100K+ concurrent connections by deploying IDS/IPSes to search for 10K+ rules concurrently. In this paper we set an ambitious goal: Can we do all of the above in a single server? Through the Pigasus IDS/IPS, we show that this  goal is achievable, perhaps for the first time, by building on recent advances in FPGA-capable SmartNICs. Pigasus' design  takes an FPGA-first approach, where the majority of processing, and all state and control flow are managed on the FPGA. However, doing so requires careful design of algorithms and data structures to ensure fast common-case performance while densely utilizing system memory resources. Our experiments with a variety of traces show that Pigasus can support 100Gbps using an average of 5 cores and 1 FPGA, using 38x less wattage than a CPU-only approach.}
+}

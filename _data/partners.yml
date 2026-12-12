@@ -1,0 +1,17 @@
+# Partner logos shown in the home page hero, in this order. height = display height in px.
+- name: Carnegie Mellon University
+  url: https://www.cmu.edu/
+  logo: /assets/img/partners/cmu.svg
+  height: 17
+- name: Arizona State University
+  url: https://www.asu.edu/
+  logo: /assets/img/partners/asu.png
+  height: 34
+- name: University of Vermont
+  url: https://www.uvm.edu/
+  logo: /assets/img/partners/uvm.svg
+  height: 42
+- name: Community Forge
+  url: https://www.forge.community/
+  logo: /assets/img/partners/communityforge.png
+  height: 64

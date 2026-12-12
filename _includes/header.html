@@ -1,0 +1,13 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-label">Carnegie Mellon University</span>
+      <span class="brand-name">Constellation Center</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} class="active" aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/papers.html' | relative_url }}"{% if page.nav == 'papers' %} class="active" aria-current="page"{% endif %}>Papers</a>
+      <a href="{{ '/people.html' | relative_url }}"{% if page.nav == 'people' %} class="active" aria-current="page"{% endif %}>People</a>
+    </nav>
+  </div>
+</header>

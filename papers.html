@@ -1,0 +1,24 @@
+---
+layout: default
+title: Papers
+nav: papers
+areas:
+  - key: software
+    title: "Software: AI tools anyone can build"
+  - key: models
+    title: "Models: Small, Private, and Secure"
+  - key: hardware
+    title: "Hardware: Edge-first chips for energy efficient small models"
+  - key: energy
+    title: "Energy: Distribution over centralization"
+---
+<div class="wrap papers">
+  <h1 class="page-title">Papers</h1>
+  <p class="page-intro">Selected prior work by Center investigators.</p>
+  {% for area in page.areas %}
+  <section id="{{ area.key }}">
+    <h2>{{ area.title }}</h2>
+    {% bibliography --query @*[area={{ area.key }}] %}
+  </section>
+  {% endfor %}
+</div>

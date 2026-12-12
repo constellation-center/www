@@ -1,0 +1,38 @@
+---
+layout: default
+title: Home
+nav: home
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <h1>A <em>personal computing revolution</em> for AI.</h1>
+      <ul class="partner-logos" aria-label="Partner institutions">
+        {% for p in site.data.partners %}
+        <li><a href="{{ p.url }}"><img src="{{ p.logo | relative_url }}" alt="{{ p.name }}" style="height: {{ p.height | default: 44 }}px"></a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% include constellation.svg.html %}
+  </div>
+</section>
+
+<div class="wrap home-body">
+  <section>
+    <h2 class="eyebrow">Our mission</h2>
+    <p>Today’s AI runs like the mainframes of the 1960s. Specialized machines sit in warehouse-sized data centers, owned by just a few organizations.</p>
+    <p>We envision a personal computing revolution for AI, in which hospitals, schools, businesses, and governments are empowered to run AI on their own premises, with their own data and their own staff.</p>
+    <p>The Constellation Center brings together leading researchers from across the entire computing stack to develop the fundamentals needed for a locally-owned AI future.</p>
+  </section>
+  <section>
+    <h2 class="eyebrow">Research directions</h2>
+    <div class="thrust"><h3>Software anyone can build</h3><p>Non-experts should be able to build, adapt, secure, and maintain their own AI software.</p></div>
+    <div class="thrust"><h3>Small, private models</h3><p>Models should be designed with local adaptation in mind, while building in privacy and safety by design.</p></div>
+    <div class="thrust"><h3>Hardware for local use</h3><p>Hardware should optimize for small-scale inference models with bursty usage at the edge.</p></div>
+    <div class="thrust"><h3>Energy and the grid</h3><p>Local AI operators should partner with regional utilities to distribute AI’s costs and benefits.</p></div>
+  </section>
+</div>
+
+<div class="wrap">
+  <p class="partners"><strong>Partners</strong> Carnegie Mellon University · Arizona State University · University of Vermont · Community Forge</p>
+</div>

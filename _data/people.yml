@@ -1,0 +1,87 @@
+# Principal investigators. The People page sorts by sort_name.
+# Fields: name, sort_name, title, institution, homepage, photo (optional), role (optional; only "Co-Director").
+- name: Olivia Hsu
+  sort_name: Hsu, Olivia
+  title: Assistant Professor, Electrical and Computer Engineering
+  institution: Carnegie Mellon University
+  homepage: https://weiya711.github.io/
+  photo: /assets/img/people/hsu.jpg
+
+- name: Limin Jia
+  sort_name: Jia, Limin
+  title: Research Professor, Electrical and Computer Engineering
+  institution: Carnegie Mellon University
+  homepage: https://www.andrew.cmu.edu/user/liminjia/
+  photo: /assets/img/people/jia.jpg
+
+- name: Claire Le Goues
+  sort_name: Le Goues, Claire
+  title: Professor, Software and Societal Systems
+  institution: Carnegie Mellon University
+  homepage: https://clairelegoues.com/
+  photo: /assets/img/people/legoues.jpg
+
+- name: Heather Miller
+  sort_name: Miller, Heather
+  title: Associate Professor, Software and Societal Systems
+  institution: Carnegie Mellon University
+  homepage: https://heather.miller.am/
+  photo: /assets/img/people/miller.jpg
+
+- name: Amritanshu Pandey
+  sort_name: Pandey, Amritanshu
+  title: Assistant Professor, Electrical and Biomedical Engineering
+  institution: University of Vermont
+  homepage: https://www.amrit-pandey.com/
+  photo: /assets/img/people/pandey.jpg
+
+- name: Aditi Raghunathan
+  sort_name: Raghunathan, Aditi
+  title: Raj Reddy Assistant Professor, Computer Science
+  institution: Carnegie Mellon University
+  homepage: https://www.cs.cmu.edu/~aditirag/
+  photo: /assets/img/people/raghunathan.jpg
+
+- name: Lalitha Sankar
+  sort_name: Sankar, Lalitha
+  title: Professor, Electrical, Computer and Energy Engineering
+  institution: Arizona State University
+  homepage: https://sankarlab.github.io/
+  photo: /assets/img/people/sankar.jpg
+
+- name: Justine Sherry
+  sort_name: Sherry, Justine
+  title: Associate Professor, Computer Science
+  institution: Carnegie Mellon University
+  homepage: https://www.justinesherry.com/
+  photo: /assets/img/people/sherry.jpg
+  role: Co-Director
+
+- name: Michael Skirpan
+  sort_name: Skirpan, Michael
+  title: Associate Teaching Professor, ECE and Software and Societal Systems
+  institution: Carnegie Mellon University / Community Forge
+  homepage: https://mwskirpan.com/
+  photo: /assets/img/people/skirpan.jpg
+
+- name: Virginia Smith
+  sort_name: Smith, Virginia
+  title: Leonardo Associate Professor, Machine Learning
+  institution: Carnegie Mellon University
+  homepage: https://www.cs.cmu.edu/~smithv/
+  photo: /assets/img/people/smith.jpg
+
+- name: Akshitha Sriraman
+  sort_name: Sriraman, Akshitha
+  title: Assistant Professor, Electrical and Computer Engineering
+  institution: Carnegie Mellon University
+  homepage: https://users.ece.cmu.edu/~asrirama/
+  photo: /assets/img/people/sriraman.jpg
+  role: Co-Director
+
+- name: Pat Virtue
+  sort_name: Virtue, Pat
+  title: Assistant Teaching Professor, Computer Science and Machine Learning
+  institution: Carnegie Mellon University
+  homepage: https://www.cs.cmu.edu/~pvirtue/
+  photo: /assets/img/people/virtue.jpg
