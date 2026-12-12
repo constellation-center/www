@@ -1,15 +1,34 @@
 require_relative "test_helper"
 
 class PeopleTest < Minitest::Test
-  EXPECTED = ["Olivia Hsu", "Limin Jia", "Claire Le Goues", "Heather Miller", "Amritanshu Pandey",
+  EXPECTED = ["Giulia Fanti", "Olivia Hsu", "Limin Jia", "Claire Le Goues", "Heather Miller", "Amritanshu Pandey",
     "Aditi Raghunathan", "Lalitha Sankar", "Justine Sherry", "Michael Skirpan", "Virginia Smith",
     "Akshitha Sriraman", "Pat Virtue"]
 
-  def cards = page("people.html").css(".people-grid .person")
+  def doc = @doc ||= page("people.html")
+  def cards = doc.css("section#pis .people-grid .person")
+  def section_names(id) = doc.css("section##{id} .person .name").map { |n| n.text.strip }
   def name_of(c) = c.at_css(".name").text.strip
 
   def test_all_twelve_alphabetical
     assert_equal EXPECTED, cards.map { |c| name_of(c) }
+  end
+
+  def test_sections_and_headings
+    assert_equal "People", doc.at_css("h1").text.strip
+    assert_equal ["Principal Investigators", "Students", "Advisory Board"], doc.css("main section h2").map { |h| h.text.strip }
+    refute_includes doc.at_css("main").text, "Principal investigators of the Constellation Center."
+  end
+
+  def test_students
+    assert_equal ["Yiran Lei", "Jaylen Wang"], section_names("students")
+  end
+
+  def test_advisory_board
+    assert_equal ["George Amvrosiadis", "Costa Samaras"], section_names("advisory")
+    adv = doc.css("section#advisory .person")
+    assert_includes adv.find { |c| c.text.include?("Samaras") }.text, "Scott Institute"
+    assert_includes adv.find { |c| c.text.include?("Amvrosiadis") }.text, "Parallel Data Lab"
   end
 
   def test_people_nav_is_active
@@ -17,13 +36,13 @@ class PeopleTest < Minitest::Test
   end
 
   def test_co_directors_tagged
-    tagged = cards.select { |c| c.at_css(".role-tag") }
+    tagged = doc.css(".person").select { |c| c.at_css(".role-tag") }
     assert_equal ["Justine Sherry", "Akshitha Sriraman"], tagged.map { |c| name_of(c) }
     tagged.each { |c| assert_equal "Co-Director", c.at_css(".role-tag").text.strip }
   end
 
   def test_each_card_links_home_and_has_details
-    cards.each do |c|
+    doc.css(".person").each do |c|
       links = c.css("a[href^='http']").map { |a| a["href"] }.uniq
       assert_equal 1, links.size, c.text
       refute_empty c.at_css(".title").text.strip
@@ -32,7 +51,7 @@ class PeopleTest < Minitest::Test
   end
 
   def test_photos_have_alt_and_exist
-    cards.css("img").each do |img|
+    doc.css(".person img").each do |img|
       assert_equal name_of(img.ancestors(".person").first), img["alt"]
       assert File.exist?(File.join(SITE, img["src"])), img["src"]
     end

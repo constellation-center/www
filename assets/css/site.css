@@ -127,3 +127,5 @@ main:focus { outline: none; }
 .partner-logos { list-style: none; padding: 0; margin: 1.75rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.75rem; }
 .partner-logos img { display: block; width: auto; max-width: 220px; object-fit: contain; object-position: left center; }
 @media (max-width: 760px) { .partner-logos { gap: 1rem 1.5rem; } .partner-logos img { max-width: 150px; } }
+
+.people-section h2 { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; border-bottom: 1px solid var(--steel); padding-bottom: .3rem; margin: 2.25rem 0 1.5rem; }

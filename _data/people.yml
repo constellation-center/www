@@ -1,5 +1,13 @@
 # Principal investigators. The People page sorts by sort_name.
-# Fields: name, sort_name, title, institution, homepage, photo (optional), role (optional; only "Co-Director").
+# Fields: name, sort_name, title, institution, homepage, photo (optional), role (optional; only "Co-Director"),
+# group (optional: pi [default], student, advisory).
+- name: Giulia Fanti
+  sort_name: Fanti, Giulia
+  title: Angel Jordan Associate Professor, Electrical and Computer Engineering
+  institution: Carnegie Mellon University
+  homepage: https://www.andrew.cmu.edu/user/gfanti/
+  photo: /assets/img/people/fanti.jpg
+
 - name: Olivia Hsu
   sort_name: Hsu, Olivia
   title: Assistant Professor, Electrical and Computer Engineering
@@ -85,3 +93,37 @@
   institution: Carnegie Mellon University
   homepage: https://www.cs.cmu.edu/~pvirtue/
   photo: /assets/img/people/virtue.jpg
+
+# Students
+- name: Yiran Lei
+  sort_name: Lei, Yiran
+  group: student
+  title: PhD Student, Computer Science
+  institution: Carnegie Mellon University
+  homepage: https://www.yiranlei.com/
+  photo: /assets/img/people/lei.jpg
+
+- name: Jaylen Wang
+  sort_name: Wang, Jaylen
+  group: student
+  title: PhD Student, Electrical and Computer Engineering
+  institution: Carnegie Mellon University
+  homepage: https://jaylenwang.com/
+  photo: /assets/img/people/wang.jpg
+
+# Advisory Board
+- name: George Amvrosiadis
+  sort_name: Amvrosiadis, George
+  group: advisory
+  title: Co-Director, Parallel Data Lab; Associate Research Professor, Electrical and Computer Engineering
+  institution: Carnegie Mellon University
+  homepage: https://www.ece.cmu.edu/~gamvrosi
+  photo: /assets/img/people/amvrosiadis.jpg
+
+- name: Costa Samaras
+  sort_name: Samaras, Costa
+  group: advisory
+  title: Director, Wilton E. Scott Institute for Energy Innovation; Trustee Professor, Civil and Environmental Engineering
+  institution: Carnegie Mellon University
+  homepage: https://cee.engineering.cmu.edu/directory/bios/samaras-costa.html
+  photo: /assets/img/people/samaras.jpg

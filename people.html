@@ -2,28 +2,34 @@
 layout: default
 title: People
 nav: people
+# Each person in _data/people.yml has a `group` (pi, student, advisory); no group means pi.
+sections:
+  - id: pis
+    group: pi
+    title: Principal Investigators
+  - id: students
+    group: student
+    title: Students
+  - id: advisory
+    group: advisory
+    title: Advisory Board
 ---
 <div class="wrap">
   <h1 class="page-title">People</h1>
-  <p class="page-intro">Principal investigators of the Constellation Center.</p>
-
-  <ul class="people-grid">
-    {% assign people = site.data.people | sort: "sort_name" %}
-    {% for p in people %}
-    {% assign words = p.name | split: " " %}
-    <li class="person">
-      <a class="photo-link" href="{{ p.homepage }}" tabindex="-1" aria-hidden="true">
-        {% if p.photo %}
-        <img class="photo" src="{{ p.photo | relative_url }}" alt="{{ p.name }}" width="400" height="400" loading="lazy">
-        {% else %}
-        <span class="photo photo--initials">{{ words.first | slice: 0 }}{{ words.last | slice: 0 }}</span>
-        {% endif %}
-      </a>
-      <a class="name" href="{{ p.homepage }}">{{ p.name }}</a>
-      {% if p.role %}<span class="role-tag">{{ p.role }}</span>{% endif %}
-      <span class="title">{{ p.title }}</span>
-      <span class="institution">{{ p.institution }}</span>
-    </li>
-    {% endfor %}
-  </ul>
+  {% assign everyone = site.data.people | sort: "sort_name" %}
+  {% for s in page.sections %}
+    {% if s.group == "pi" %}
+      {% assign members = everyone | where_exp: "p", "p.group == nil or p.group == 'pi'" %}
+    {% else %}
+      {% assign members = everyone | where: "group", s.group %}
+    {% endif %}
+    {% if members.size > 0 %}
+  <section id="{{ s.id }}" class="people-section">
+    <h2>{{ s.title }}</h2>
+    <ul class="people-grid">
+      {% for p in members %}{% include person-card.html p=p %}{% endfor %}
+    </ul>
+  </section>
+    {% endif %}
+  {% endfor %}
 </div>
